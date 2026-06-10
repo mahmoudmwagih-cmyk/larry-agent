@@ -1,0 +1,18 @@
+{
+  "spaName": "Your Spa Name",
+  "ownerName": "Owner Name",
+  "tagline": "Your tagline here",
+  "services": ["Botox", "Filler", "Laser", "Microneedling", "Chemical Peels"],
+  "primaryService": "Botox & Filler",
+  "targetClient": "Women 28-55 who want to look refreshed, confident, and natural",
+  "brandVoice": "Warm, expert, trustworthy — never salesy or pushy",
+  "primaryColor": "#C9962A",
+  "secondaryColor": "#0A0E1A",
+  "activeOffer": "Free consultation with any first treatment",
+  "location": "Your City, State",
+  "phone": "(555) 000-0000",
+  "website": "yourwebsite.com",
+  "guaranteeText": "If you're not happy after your first treatment, we'll make it right — no questions asked.",
+  "credentialHighlight": "Board-certified practitioners with 7+ years in medical aesthetics",
+  "socialProofStat": "500+ happy clients in [City]"
+}
